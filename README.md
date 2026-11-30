@@ -66,7 +66,7 @@ flowchart TD
 ```
 
 | Rule | What it means in practice |
-|---|---|
+| --- | --- |
 | **Lookup order** | `.github/` first, then the root, then `docs/`: in the repository, and then here |
 | **Issue forms are all or nothing** | A repository with anything in its own `.github/ISSUE_TEMPLATE/`, even a lone `config.yml`, uses none of the forms here |
 | **Any visibility** | Defaults apply to public and private repositories alike. This repository has to stay public for any of it to work |
@@ -82,7 +82,7 @@ Source: GitHub's guide to
 ## 📦 What's inside
 
 | File | What it does | Where people see it |
-|---|---|---|
+| --- | --- | --- |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to propose a change: a small fix goes straight to a pull request, anything bigger starts with an issue. One change per pull request, signed commits, squash merges | A link when someone opens an issue or a pull request, and **Contributing** in the sidebar |
 | [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | The [Contributor Covenant 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/), with reports going to the contact details on my profile, or to GitHub when a report concerns me | **Code of conduct** in the sidebar and the community profile |
 | [`SECURITY.md`](SECURITY.md) | Report a vulnerability privately through the Security tab, never in a public issue, with best-effort response targets | **Security policy** in the Security tab, and a link in the issue chooser |
@@ -142,7 +142,7 @@ Every public repository in the account except this one, and what each one takes 
 ✅ uses the default
 
 | Repository | What it is | Contributing | Conduct | Security | Support | Issue forms | PR template |
-|---|---|:--:|:--:|:--:|:--:|:--:|:--:|
+| --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
 | [plex-renamer](https://github.com/agusgonzaleznic/plex-renamer) | Renames a media library to the naming standard Plex publishes, with a journal that can undo any run | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [github-reusable-workflows](https://github.com/agusgonzaleznic/github-reusable-workflows) | The shared GitHub Actions workflows the other repositories call, pinned to full commit SHAs | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [drive-berlin](https://github.com/agusgonzaleznic/drive-berlin) | *Führerschein Hero*: converting a non-EU driving licence in Berlin, with a full theory course in English | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -172,7 +172,7 @@ stops applying there for that kind of file.
 <summary><b>What isn't here, and why</b></summary>
 
 | File | Why it isn't here |
-|---|---|
+| --- | --- |
 | `LICENSE` | GitHub doesn't support a default licence. Each repository carries its own |
 | `FUNDING.yml` | Every repository that shows a Sponsor button has its own |
 | Discussion category forms | Discussions are off in every repository |
