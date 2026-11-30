@@ -31,7 +31,7 @@ These are personal projects that I maintain in my own time, so what follows is a
 commitment and not a service level agreement:
 
 | Stage | Best-effort target |
-|---|---|
+| --- | --- |
 | Acknowledgement that the report arrived | Within 7 days |
 | A first assessment and a view on severity | Within 30 days |
 | A fix for a confirmed high-severity issue | As soon as practical, ahead of other work |
